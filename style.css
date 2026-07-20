@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+.parallax{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment: fixed; 
+}
+.content{
+    background: rgba(0,0,0,0.5);
+    padding: 25px 40px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+.content p{
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+.spring{
+    background-image: url("./spring.png");
+}
+.summer{
+    background-image: url("./summer.png");
+}
+.autumn{
+    background-image: url("./autum.png");
+}
+.winter{
+    background-image: url("./winter.png");
+}
